@@ -3,7 +3,8 @@
 A simple DevOps project where I deployed a static website on an AWS EC2 instance using Apache Web Server.
 This project demonstrates skills in Linux administration, cloud infrastructure setup, Git, SSH, and hosting a web application on AWS.
 
-🏗️ Project Overview
+
+🏗️ Project Overview :
 
 This project showcases the process of deploying a website onto a public cloud server using AWS EC2.
 The workflow includes:
@@ -22,15 +23,18 @@ Deploying website files to /var/www/html
 
 Hosting and accessing the website using the EC2 public IP
 
-🧰 Technologies Used
-Technology	             Purpose
-AWS EC2	             Virtual server to host the website
-SSH	                 Secure remote connection
-Git	                 Version control & code deployment
-Apache2	             Web server used to host the website
-Linux(Ubuntu)	       OS used in EC2 instance
 
-📌 Deployment Steps
+🧰 Technologies Used :
+
+Technology	                Purpose
+1)AWS EC2	           -      Virtual server to host the website
+2)SSH	               -     Secure remote connection
+3)Git	               -      Version control & code deployment
+4)Apache2	           -      Web server used to host the website
+5)Linux(Ubuntu)	     -     OS used in EC2 instance
+
+📌 Deployment Steps :
+
 1️⃣ Launched an AWS EC2 Instance
 
 Created an EC2 instance (Ubuntu)
@@ -76,13 +80,13 @@ http://<your-ec2-public-ip>
 
 If everything is setup correctly → 🎉 Your website is LIVE!
 
-📸 Project Output
+📸 Project Output :
 
 ✔️ Successfully hosted the website on AWS EC2 using Apache
 ✔️ Accessible publicly using EC2 Public IP
 ✔️ Demonstrates Cloud + DevOps fundamentals
 
-📂 Project Structure
+📂 Project Structure : 
 aws-devops-website-deployment/
 │── index.html
 │── images/
